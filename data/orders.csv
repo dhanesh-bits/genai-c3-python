@@ -1,0 +1,6 @@
+Order_ID,Customer,City,Amount,Status
+101,Rahul,Bangalore,2500,Delivered
+102,Anjali,Hyderabad,,Delivered
+103,Rahul,Bangalore,2500,Delivered
+103,Rahul,Bangalore,2500,Delivered
+104,Vijay,Chennai,4500,Cancelled
